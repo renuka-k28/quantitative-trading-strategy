@@ -1,0 +1,22 @@
+Metric,Strategy,Buy & Hold Benchmark
+Initial Capital,"$100,000.00","$100,000.00"
+Total Return,23.04%,186.34%
+CAGR,2.10%,11.12%
+Annualized Volatility,7.69%,17.69%
+Sharpe Ratio (Rf=0%),0.05,0.57
+Sortino Ratio,0.06,0.54
+Maximum Drawdown,-21.86%,-34.10%
+Max Drawdown Duration,917 days,512 days
+Calmar Ratio,0.10,0.33
+Market Beta,0.19,1.00
+Alpha (Annualized),-1.60%,0.00%
+Market Exposure,47.1%,100.0%
+Total Completed Trades,50,1
+Win Rate,44.00%,N/A
+Profit Factor,1.38,N/A
+Average Win,3.37%,N/A
+Average Loss,-1.81%,N/A
+Win / Loss Ratio,1.87,N/A
+Best Trade,11.07%,N/A
+Worst Trade,-5.40%,N/A
+Avg Holding Period,34.5 days,2515 days

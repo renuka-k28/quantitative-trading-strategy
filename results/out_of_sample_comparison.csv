@@ -1,0 +1,3 @@
+Period,Date_Range,Total_Return_Pct,CAGR_Pct,Sharpe_Ratio,Sortino_Ratio,Max_Drawdown_Pct,Win_Rate_Pct,Profit_Factor,Total_Trades
+In-Sample (Dev),2015-01 to 2020-12,30.14,4.49,0.65,0.41,-9.74,50.0,1.82,28
+Out-of-Sample (Test),2021-01 to 2024-12,-7.37,-1.9,-0.19,-0.12,-21.86,31.82,0.74,22
